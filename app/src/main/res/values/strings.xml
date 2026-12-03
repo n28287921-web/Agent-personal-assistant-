@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AI Mobile Agent 2.0</string>
+    <string name="accessibility_service_label">AI Mobile Agent UI Automation</string>
+    <string name="accessibility_service_description">User-authorized companion accessibility service for reading active window context and performing approved navigation actions (Back, Home, Recents, Notifications) when triggered by the user.</string>
+    <string name="notification_listener_label">AI Mobile Agent Notification Bridge</string>
+    <string name="notification_channel_name">Agent Companion Sync</string>
+    <string name="notification_channel_desc">Status updates for background automation tasks and Netlify HTTPS bridge sync.</string>
+</resources>

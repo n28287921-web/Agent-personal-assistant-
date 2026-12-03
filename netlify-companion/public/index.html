@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Mobile Agent 2.0 • Netlify Companion Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <span class="eyebrow">NETLIFY SECURE HTTPS COMPANION BRIDGE</span>
+        <h1>AI Mobile Agent 2.0</h1>
+      </div>
+      <div class="status-pill" id="bridgeStatus">Polling...</div>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Android Device Telemetry</h2>
+        <div id="deviceSummary" class="muted">Waiting for sync from Android APK (com.nasim.aimobileagent)...</div>
+        <div id="permissionGrid" class="perm-grid"></div>
+      </article>
+
+      <article class="card">
+        <h2>Dispatch Remote Command to Android</h2>
+        <form id="commandForm" class="stack">
+          <input id="bridgeTokenInput" type="password" placeholder="Optional Bearer Token (if AGENT_BRIDGE_TOKEN set)" />
+          <textarea id="commandInput" rows="3" placeholder="Example: Open WhatsApp, or Hindi: कैमरा खोलो"></textarea>
+          <button type="submit">Queue Command for APK</button>
+        </form>
+        <div id="commandFeedback" class="muted"></div>
+        <h3>Recent Command Queue</h3>
+        <ul id="commandList" class="list"></ul>
+      </article>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Captured Android Notifications</h2>
+        <ul id="notifList" class="list"></ul>
+      </article>
+
+      <article class="card">
+        <h2>Aria Gemini AI (Server-Side Netlify)</h2>
+        <form id="aiForm" class="stack">
+          <input id="aiPrompt" type="text" placeholder="Ask Aria in Hindi or English..." />
+          <button type="submit">Ask Gemini</button>
+        </form>
+        <pre id="aiReply" class="reply-box">Ready.</pre>
+      </article>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

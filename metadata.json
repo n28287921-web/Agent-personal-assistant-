@@ -1,0 +1,6 @@
+{
+  "name": "AI Mobile Agent 2.0",
+  "description": "Native Android companion app with bilingual Hindi and English voice assistant, Gemini AI via Firebase AI Logic, permission dashboard, Accessibility and Notification automation, WhatsApp/Instagram official action workflows, and secure HTTPS Netlify dashboard bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

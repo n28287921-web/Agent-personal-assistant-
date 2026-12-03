@@ -1,0 +1,9 @@
+{
+  "name": "ai-mobile-agent-netlify-companion",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Netlify Web Dashboard & Secure HTTPS Bridge for AI Mobile Agent 2.0 Android APK",
+  "scripts": {
+    "dev": "npx netlify dev"
+  }
+}
